@@ -51,11 +51,11 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 *  Place cursor in the brain somewhere and then toggle on/off the functional image using this button 
 ![Introduction-to-FSLeyes_toggle-eye-fsleyes](https://github.com/mwvoss/PSY4025_FA23/assets/24663988/053288c2-8086-4b68-b2cf-5b5ee4598da1)
 
-* Try to answer these questions with your neighbors 
- 2.0. Does the functional image have more or less anatomical detail than the structural T1 image?
- 2.1. What kinds of tissues are the brightest and darkest? <br>
- 2.2. How many dimensions are there in the functional image?
- 2.3. Use the menu at the top-left of your screen to view the BOLD timeseries for a voxel: View -> Time Series. How does the timeseries compare inside vs. outside the brain. 
+*** Try to answer these questions with your neighbors ** <br>
+>  2.0. Does the functional image have more or less anatomical detail than the structural T1 image? <br>
+>  2.1. What kinds of tissues are the brightest and darkest? <br>
+>  2.2. How many dimensions are there in the functional image? <br>
+>  2.3. Use the menu at the top-left of your screen to view the BOLD timeseries for a voxel: View -> Time Series. How does the timeseries compare inside vs. outside the brain.  <br>
 
 
 * Example with timeseries viewer on: <br>
