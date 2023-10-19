@@ -36,12 +36,12 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 <br/>
 
 **Understanding the T1 image**: Try to answer these questions with your neighbors** <br>
-  1.0. "defaced" means the face has been removed from the image, why do you think we did that?
-  1.1. What kinds of tissues are the brightest and darkest? <br>
-  1.2. Place your cursor at different places in the image and see how it affects coordinates  <br>
-  1.3. In addition to the coordinate location of your cursor, what additional information is being shown here? <br>
-  1.4. How many dimensions are there in the image? <br>
-  1.5. What do the letters on the four sides of each view shown below mean?  <br>
+>   1.0. "defaced" means the face has been removed from the image, why do you think we did that? <br>
+>   1.1. What kinds of tissues are the brightest and darkest? <br>
+>   1.2. Place your cursor at different places in the image and see how it affects coordinates  <br>
+>   1.3. In addition to the coordinate location of your cursor, what additional information is being shown here? <br>
+>   1.4. How many dimensions are there in the image? <br>
+>   1.5. What do the letters on the four sides of each view shown below mean?  <br>
 <br/>
 
 
