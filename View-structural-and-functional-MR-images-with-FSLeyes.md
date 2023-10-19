@@ -56,9 +56,9 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 >  2.1. What kinds of tissues are the brightest and darkest? <br>
 >  2.2. How many dimensions are there in the functional image? <br>
 >  2.3. Use the menu at the top-left of your screen to view the BOLD timeseries for a voxel: View -> Time Series. How does the timeseries compare inside vs. outside the brain.  <br>
+<br>
 
-
-**Example with timeseries viewer on: ** <br>
+**Example with timeseries viewer on:** <br>
 ![Introduction-to-FSLeyes_time-series](https://github.com/mwvoss/PSY4025_FA23/assets/24663988/e88cfa75-3fc9-4fc4-af3f-415ace30c713)
 
 
