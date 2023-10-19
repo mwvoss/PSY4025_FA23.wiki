@@ -36,7 +36,7 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 <br/>
 
 **Understanding the T1 image**: <br/>
-* Try to answer these questions with your neighbors <br>
+**Try to answer these questions with your neighbors** <br>
   1.0. "defaced" means the face has been removed from the image, why do you think we did that?
   1.1. What kinds of tissues are the brightest and darkest? <br>
   1.2. Place your cursor at different places in the image and see how it affects coordinates  <br>
