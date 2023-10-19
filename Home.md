@@ -5,4 +5,5 @@ Access software:
 
 
 Use FSLeyes to view images
+* View structural and functional MR images in FSLeyes ([link](https://github.com/mwvoss/PSY4025_FA23/wiki/View-structural-and-functional-MR-images-with-FSLeyes))
 
