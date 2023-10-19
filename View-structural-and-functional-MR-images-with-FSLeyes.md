@@ -50,6 +50,7 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 *  Add the file named `sub-97_task-flanker_bold.nii.gz`
 *  Place cursor in the brain somewhere and then toggle on/off the functional image using this button 
 ![Introduction-to-FSLeyes_toggle-eye-fsleyes](https://github.com/mwvoss/PSY4025_FA23/assets/24663988/053288c2-8086-4b68-b2cf-5b5ee4598da1)
+<br/>
 
 **Try to answer these questions with your neighbors** <br>
 >  2.0. Does the functional image have more or less anatomical detail than the structural T1 image? <br>
