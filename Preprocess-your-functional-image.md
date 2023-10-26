@@ -44,10 +44,13 @@
 
 **When you've set registration, click `Go`** <br/>
 
-An html file should pop up in your browser, showing a log of the analyses progress. As it's running let's locate and talk through the output. <br/>
+An html file should pop up in your browser, showing a log of the analyses progress. For preprocessing output, we will focus on `Registration` and `Pre-Stats`. As it's running let's locate and talk through the output.  <br/>
 
 ![sub001_preproc](https://github.com/mwvoss/PSY4025_FA23/assets/24663988/3acb5253-d7d8-42f9-a840-872ef54c8935)
 
 
 <br/>
+
+**On your own: complete sub-002 and sub-003. Results for registration and motion are shown below as a check of your output.**<br/>
+
 <br/>
