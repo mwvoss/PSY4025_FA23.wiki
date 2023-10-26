@@ -27,4 +27,19 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 * Example default settings <br/> 
 ![betDefault](https://github.com/mwvoss/PSY4025_FA23/assets/24663988/b39c96b4-29ba-455d-9135-f74f5b8d2eec)
 
+<br/>
+**Checking BET:**<br/>
+* Use the GUI menu to open your defaced T1 and brain mask in FSLeyes
+* Use the `Opacity` slider to make the mask transparent so you can see the brain image in the background
+* Checklist
+* [ ] Top of the brain: does the mask cover the brain and not spill into the eyes or skull?
+* [ ] Bottom of the brain: does the mask "hug" the brainstem or spill into the throat?
 
+<br/>
+**Modifying BET settings:**<br/>
+* Open or go back to the BET GUI
+* An advanced option that always helps: Use the dropdown menu to select `Robust brain centre estimation`
+* If your mask was too small or large at the top of the brain, change the `Fractional intensity threshold` 
+* If your mask was too small or large at either the top or the bottom of the brain, change the `Threshold gradient`
+
+![betMods](https://github.com/mwvoss/PSY4025_FA23/assets/24663988/193ece81-3bd6-4294-a9bc-83b78e8e3b0f)
