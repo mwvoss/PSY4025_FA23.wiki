@@ -46,7 +46,8 @@
 
 An html file should pop up in your browser, showing a log of the analyses progress. As it's running let's locate and talk through the output. <br/>
 
-![feat-html-report-header](images/preprocessing_feat-html-report-header.png)
+![sub001_preproc](https://github.com/mwvoss/PSY4025_FA23/assets/24663988/3acb5253-d7d8-42f9-a840-872ef54c8935)
+
 
 <br/>
 <br/>
