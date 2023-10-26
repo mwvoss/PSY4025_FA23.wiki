@@ -41,5 +41,6 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 * An advanced option that always helps: Use the dropdown menu to select `Robust brain centre estimation`
 * If your mask was too small or large at the top of the brain, change the `Fractional intensity threshold` 
 * If your mask was too small or large at either the top or the bottom of the brain, change the `Threshold gradient`
+
 ![betMods](https://github.com/mwvoss/PSY4025_FA23/assets/24663988/5b5a6a4f-fffb-4a25-8920-c1c52e6e6839)
 
