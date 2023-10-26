@@ -13,3 +13,4 @@ Welcome to the PSY4025_FA23 wiki!
 # Flanker data set analysis
 * Download dataset ([link](https://github.com/mwvoss/PSY4025_FA23/wiki/Download-Flanker-dataset))
 * Skull-strip your T1 ([link](https://github.com/mwvoss/PSY4025_FA23/wiki/Skull-strip-the-T1-image))
+* Preprocess your functional image ([link](https://github.com/mwvoss/PSY4025_FA23/wiki/Preprocess-your-functional-image))
