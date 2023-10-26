@@ -53,4 +53,7 @@ An html file should pop up in your browser, showing a log of the analyses progre
 
 **On your own: complete sub-002 and sub-003. Results for registration and motion are shown below as a check of your output.**<br/>
 
+<img width="930" alt="sub002" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/1264adb2-645b-48a4-b5c7-e70cc1af419c">
+
+
 <br/>
