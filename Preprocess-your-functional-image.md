@@ -1,0 +1,52 @@
+
+
+**Open the FEAT GUI:**<br/>
+*  If FSL menu still open, let's move to the `FEAT FMRI analysis` menu
+*  If FSL menu closed, in terminal type `fsl` and click on `FEAT FMRI analysis`
+
+
+**Define scope of `First-level analysis` to `Preprocessing` at the top of the GUI:**
+<br/> 
+![preprocessing_feat-set-preprocessing-only](https://github.com/mwvoss/PSY4025_FA23/assets/24663988/309dafec-e7dc-4ff5-99f8-2250e61a3b7e)
+<br/>
+<br/>
+
+**Data tab in FEAT GUI:**<br/>
+*  On the `Data` tab, click `Select 4D data` and select your subject's fMRI flanker data
+*  For example, subject sub-001's functional flanker data is in the `func` folder and named `sub-001_task-flanker_bold.nii.gz`
+*  Set the `Output directory` as that subject's `func` folder
+*  Name your output folder `flanker.feat` like the example below
+*  Do not delete volumes or change the high-pass filter <br/>
+
+![InputOutput](https://github.com/mwvoss/PSY4025_FA23/assets/24663988/e1589a1e-d2c6-4b78-9574-11ce9e980d97)
+
+
+**Pre-stats tab in FEAT GUI:**<br/>
+*  Keep MCFLIRT on with the default reference volume
+*  Keep slice-timing as `None` here
+*  Keep BET brain extraction on for the functional data (yellow box means 'on')
+*  Set spatial smoothing to 6 mm
+*  Keep the highpass filter on 
+*  Do not turn on MELODIC ICA data exploration
+<br/>
+
+![PreStats](https://github.com/mwvoss/PSY4025_FA23/assets/24663988/53de9dd7-3b9c-4242-bd3c-85f8f704760a)
+
+
+
+**Registration tab in FEAT GUI:**<br/>
+*  Select `Main structural image` to open that window
+*  Set your skull-stripped `_brain` image that you skull-stripped as the main structural image
+*  Change search options to `Full search` and `12 DOF` <br/>
+
+![Registration](https://github.com/mwvoss/PSY4025_FA23/assets/24663988/830efd78-6083-461b-bb4a-e9dbbaf91084)
+
+
+**When you've set registration, click `Go`** <br/>
+
+An html file should pop up in your browser, showing a log of the analyses progress. As it's running let's locate and talk through the output. <br/>
+
+![feat-html-report-header](images/preprocessing_feat-html-report-header.png)
+
+<br/>
+<br/>
