@@ -55,5 +55,8 @@ An html file should pop up in your browser, showing a log of the analyses progre
 
 <img width="930" alt="sub002" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/1264adb2-645b-48a4-b5c7-e70cc1af419c">
 
+<br/>
+<img width="929" alt="sub003" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/603157fb-b521-4b82-81d6-7e4d6b55551d">
+
 
 <br/>
