@@ -21,30 +21,34 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 <img width="578" alt="inputOutliers" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/d4e1ccb6-998a-49ae-a690-db9652d3e7fc">
 
 
-*  Next, click on `Full model setup`. We will walk through set up of this as a class, including a closer look at the structure of the input text files. However, for reference, tabs for each explanatory variable (EV) should look like what is shown below: <br/>
+*  Next, click on `Full model setup`. Set up your model using tabs for each explanatory variable (EV) like shown below: <br/>
 
 EV1: <br/>
-![feat-full-model-setup-ev1](images/single-subject_feat-full-model-setup-ev1.png) <br/>
+<img width="420" alt="EV-con" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/3e3e2b63-4ddc-4034-97fa-e5ed76bfeaa3"> <br/>
 
 EV2: <br/>
-![feat-full-model-setup-ev2](images/single-subject_feat-full-model-setup-ev2.png) <br/>
+<img width="424" alt="EV-neu" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/8837262b-edf5-406d-b0d1-219f97360c3b" <br/>
 
 EV3: <br/>
-![feat-full-model-setup-ev3](images/single-subject_feat-full-model-setup-ev3.png) <br/>
+<img width="421" alt="EV-inc" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/c3492c2e-fb3f-4438-9801-f7454e46f2ad"> <br/>
 
 EV4: <br/>
-![feat-full-model-setup-ev4](images/single-subject_feat-full-model-setup-ev4.png) <br/>
+<img width="420" alt="EV-errors" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/8560cd5f-34c5-4ef7-90ae-7692bde43083"> <br/>
 
-*  After setting up the EVs, stay in the `Full model setup` window and go to the `Contrasts & F-tests` tab. Set up the contrasts as below, and we will discuss what this means. Click `Done` when setup complete. <br/>
-![feat-contrast-settings](images/single-subject_feat-contrast-settings.png)
+*  After setting up the EVs, stay in the `Full model setup` window and go to the `Contrasts & F-tests` tab. Set up the contrasts as below. Click `Done` when setup complete. <br/>
+<img width="424" alt="taskContrasts" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/9af5a33b-4a12-4073-97b2-af3eeb9f18b6">
 
-* After completing the `Full model setup` you will get your model! Let's walk through it to understand the figure. <br/>
-![feat-model-with-temporal-derivative](images/single-subject_feat-model-with-temporal-derivative.png)
+
+* After completing the `Full model setup` you will get your task model! <br/>
+<img width="587" alt="taskModel" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/3449ea40-1033-4476-83ec-646d37af9df9">
+
 
 * The last tab in the FEAT GUI is `Post-stats`. We will leave the defaults on for now. The settings here are most relevant when we get to group-level analyses.
 
-* Click `Go`. When it's finished, the results will appear within your `flanker.feat` directory. Your html report will then include output of brain activation maps as previewed below. We will walk through the contents of the report in class. <br/>
-![feat-html-report-header-afterstats](images/single-subject_feat-html-report-header-afterstats.png)
+* Click `Go`. When it's finished, the results will appear within your `flanker.feat` directory. Your html report will then include output of brain activation maps as previewed below.<br/>
+<img width="976" alt="featReport" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/7027b602-436c-4fc9-bbf0-a85f65d86307">
+
+
 
 * Using `fsleyes` will allow us to view the results more interactively:
     * Use the html report to locate the directory where the activation maps are on your computer
