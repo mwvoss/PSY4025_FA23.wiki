@@ -40,7 +40,7 @@ EV4: <br/>
 *  After setting up the EVs, stay in the `Full model setup` window and go to the `Contrasts & F-tests` tab. Set up the contrasts as below. Click `Done` when setup complete. <br/>
 <img width="424" alt="taskContrasts" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/9af5a33b-4a12-4073-97b2-af3eeb9f18b6">
 
-<br/>
+</br>
 
 * After completing the `Full model setup` you will get your task model! <br/>
 <img width="587" alt="taskModel" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/3449ea40-1033-4476-83ec-646d37af9df9">
