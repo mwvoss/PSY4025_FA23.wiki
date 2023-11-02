@@ -11,11 +11,13 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 **Create model of task-related BOLD signal in FEAT:** <br/>
 *  In terminal, move yourself to your data folder `cd ~/fmriLab/`
 *  Type `fsl` and click on `FEAT FMRI analysis`
-*  Now instead of `Preprocessing` select `Statistics` in the drop-down menu at the top, like so: 
-![single-subject_feat-set-statistics-only](https://github.com/mwvoss/PSY4025_FA23/assets/24663988/150532b4-a88f-4fc4-8fad-2b7dc4907f8e)
+*  Now instead of `Preprocessing` select `Statistics` in the drop-down menu at the top, like so: <br/>
+![single-subject_feat-set-statistics-only](https://github.com/mwvoss/PSY4025_FA23/assets/24663988/f0468db8-8c13-45ac-ab23-5e0cc8ddd81f)
 
-*  Then select `Input is a FEAT directory` and navigate to `sub-001`'s `flanker.feat` directory:
-<img width="580" alt="featInput" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/618d1b3d-63dc-46af-9016-54d7965d0ecc">
+
+*  Then select `Input is a FEAT directory` and navigate to `sub-001`'s `flanker.feat` directory: <br/>
+<img width="580" alt="featInput" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/87959e8f-1637-4937-b3fe-8bc0b77c7b2e">
+
 
 *  Move to the `Stats` tab, first turn on `Add additional confound EVs` and then select the `outliers.txt` file in your `beh` folder as shown: <br/>
 <img width="578" alt="inputOutliers" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/d4e1ccb6-998a-49ae-a690-db9652d3e7fc">
