@@ -15,9 +15,10 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 ![single-subject_feat-set-statistics-only](https://github.com/mwvoss/PSY4025_FA23/assets/24663988/150532b4-a88f-4fc4-8fad-2b7dc4907f8e)
 
 *  Then select `Input is a FEAT directory` and navigate to `sub-001`'s `flanker.feat` directory:
-<img width="580" alt="Screen Shot 2023-11-02 at 6 24 27 AM" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/6b7a01a0-19ba-4471-81ae-122713cb310a">
+<img width="580" alt="featInput" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/618d1b3d-63dc-46af-9016-54d7965d0ecc">
 
 *  Move to the `Stats` tab, first turn on `Add additional confound EVs` and then select the `outliers.txt` file in your `beh` folder as shown: <br/>
+<img width="577" alt="inputOutliers" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/fcebf2f5-2e62-4ec0-bd07-5143aeebc719">
 
 *  Next, click on `Full model setup`. We will walk through set up of this as a class, including a closer look at the structure of the input text files. However, for reference, tabs for each explanatory variable (EV) should look like what is shown below: <br/>
 
