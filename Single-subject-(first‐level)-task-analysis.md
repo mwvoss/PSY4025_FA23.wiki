@@ -58,13 +58,16 @@ EV4: <br/>
 
 * Using `fsleyes` will allow us to view the results more interactively:
     * Use the html report to locate the directory where the activation maps are on your computer
-    * Use the terminal to move yourself there: `cd ~/fmriLab/data/bids/derivatives/sub-001/func/flanker.feat`
-    * Open fsleyes through the terminal with settings for viewing FEAT output: `fsleyes -ad filtered_func_data.nii.gz stats/zstat1 stats/zstat2`
-    * You should see a display like below in `fsleyes`. Clicking on the buttons with arrows in the column labeled `Z Max location` will move your cursor to the location of that peak in brain activation. With this interactive table open, you can also view your activation maps using the `Lightbox` view we previewed when learning about `fsleyes`. Give it a try!
+    * Use the terminal to move yourself there: `cd ~/fmriLab/flankerData_n4/sub-001/func/flanker.feat/`
+    * Open fsleyes through the terminal with settings for viewing FEAT output: `fsleyes -ad filtered_func_data.nii.gz stats/zstat1 stats/zstat2 stats/zstat3`
+    * In the fsleyes menu, select `View` -> `Layouts` -> `FEAT mode` 
+    * You should see a display like below in `fsleyes`. 
+    * Clicking on the buttons with arrows in the column labeled `Z Max location` will move your cursor to the location of that peak in brain activation. Give it a try!
 </br>
+<img width="1460" alt="fsleyesFEAT" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/8d10b01a-da7b-4e2f-927e-80f9e6281810">
 
-![feat-in-fsleyes](images/single-subject_feat-in-fsleyes.png)
+
 
 </br>
-* Once you've completed all the steps above for `sub-001`, repeat for `sub-002`. Before next class, you should have statistical maps for the same contrasts, in the **same** order, for both subjects.
+* Once you've completed all the steps above for `sub-001`, repeat for `sub-002` and `sub-003`. Example PDFs for their FEAT activation reports will be on our course ICON site. Before next class, you should have statistical maps for the same contrasts, in the **same** order, for both subjects.
 
