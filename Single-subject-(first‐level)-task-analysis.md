@@ -69,7 +69,7 @@ EV4: <br/>
 
 
 <br>
-<br>
+<br/>
 
 * Once you've completed all the steps above for `sub-001`, repeat for `sub-002` and `sub-003`. Example PDFs for their FEAT activation reports will be on our course ICON site. Before next class, you should have statistical maps for the same contrasts, in the SAME order, for all subjects.
 
