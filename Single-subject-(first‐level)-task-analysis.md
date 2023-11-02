@@ -9,16 +9,15 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 <br/>
 
 **Create model of task-related BOLD signal in FEAT:** <br/>
-*  In terminal, move yourself to the derivatives folder by typing `cd ~/fmriLab/data/bids/derivatives/`
+*  In terminal, move yourself to your data folder `cd ~/fmriLab/`
 *  Type `fsl` and click on `FEAT FMRI analysis`
 *  Now instead of `Preprocessing` select `Statistics` in the drop-down menu at the top, like so: 
-![feat-set-statistics-only](images/single-subject_feat-set-statistics-only.png)
+![single-subject_feat-set-statistics-only](https://github.com/mwvoss/PSY4025_FA23/assets/24663988/150532b4-a88f-4fc4-8fad-2b7dc4907f8e)
 
-*  Then select `Input is a FEAT directory` and navigate to `sub-001`'s `flanker.feat` directory: 
-![feat-select-featdir](images/single-subject_feat-select-featdir.png)
+*  Then select `Input is a FEAT directory` and navigate to `sub-001`'s `flanker.feat` directory:
+<img width="580" alt="Screen Shot 2023-11-02 at 6 24 27 AM" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/6b7a01a0-19ba-4471-81ae-122713cb310a">
 
-*  Move to the `Stats` tab, first turn on `Add additional confound EVs` and then select the text file that is shown below: <br/>
-![feat-confound-is-outliers-textfile](images/single-subject_feat-confound-is-outliers-textfile.png)
+*  Move to the `Stats` tab, first turn on `Add additional confound EVs` and then select the `outliers.txt` file in your `beh` folder as shown: <br/>
 
 *  Next, click on `Full model setup`. We will walk through set up of this as a class, including a closer look at the structure of the input text files. However, for reference, tabs for each explanatory variable (EV) should look like what is shown below: <br/>
 
