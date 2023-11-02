@@ -11,17 +11,17 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 **Create model of task-related BOLD signal in FEAT:** <br/>
 *  In terminal, move yourself to your data folder `cd ~/fmriLab/`
 *  Type `fsl` and click on `FEAT FMRI analysis`
-*  Now instead of `Preprocessing` select `Statistics` in the drop-down menu at the top, like so: <br/>
-![single-subject_feat-set-statistics-only](https://github.com/mwvoss/PSY4025_FA23/assets/24663988/f0468db8-8c13-45ac-ab23-5e0cc8ddd81f)
+*  Now instead of `Preprocessing` select `Statistics` in the drop-down menu at the top, like so: 
+![single-subject_feat-set-statistics-only](https://github.com/mwvoss/PSY4025_FA23/assets/24663988/0f29a30a-e7e1-4b98-93ff-71b03263af36)
 
 
 *  Then select `Input is a FEAT directory` and navigate to `sub-001`'s `flanker.feat` directory: <br/>
 <img width="580" alt="featInput" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/87959e8f-1637-4937-b3fe-8bc0b77c7b2e">
-
+<br/>
 
 *  Move to the `Stats` tab, first turn on `Add additional confound EVs` and then select the `outliers.txt` file in your `beh` folder as shown: <br/>
 <img width="578" alt="inputOutliers" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/d4e1ccb6-998a-49ae-a690-db9652d3e7fc">
-
+<br/>
 
 *  Next, click on `Full model setup`. Set up your model using tabs for each explanatory variable (EV) like shown below: <br/>
 
@@ -40,17 +40,21 @@ EV4: <br/>
 *  After setting up the EVs, stay in the `Full model setup` window and go to the `Contrasts & F-tests` tab. Set up the contrasts as below. Click `Done` when setup complete. <br/>
 <img width="424" alt="taskContrasts" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/9af5a33b-4a12-4073-97b2-af3eeb9f18b6">
 
+<br/>
 
 * After completing the `Full model setup` you will get your task model! <br/>
 <img width="587" alt="taskModel" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/3449ea40-1033-4476-83ec-646d37af9df9">
 
+<br/>
 
 * The last tab in the FEAT GUI is `Post-stats`. We will leave the defaults on for now. The settings here are most relevant when we get to group-level analyses.
+
+<br/>
 
 * Click `Go`. When it's finished, the results will appear within your `flanker.feat` directory. Your html report will then include output of brain activation maps as previewed below.<br/>
 <img width="976" alt="featReport" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/7027b602-436c-4fc9-bbf0-a85f65d86307">
 
-
+<br/>
 
 * Using `fsleyes` will allow us to view the results more interactively:
     * Use the html report to locate the directory where the activation maps are on your computer
