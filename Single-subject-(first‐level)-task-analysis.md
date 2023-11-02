@@ -29,7 +29,7 @@ EV1: <br/>
 <img width="420" alt="EV-con" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/3e3e2b63-4ddc-4034-97fa-e5ed76bfeaa3"> <br/>
 
 EV2: <br/>
-<img width="424" alt="EV-neu" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/8837262b-edf5-406d-b0d1-219f97360c3b" <br/>
+<img width="424" alt="EV-neu" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/8837262b-edf5-406d-b0d1-219f97360c3b"> <br/>
 
 EV3: <br/>
 <img width="421" alt="EV-inc" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/c3492c2e-fb3f-4438-9801-f7454e46f2ad"> <br/>
