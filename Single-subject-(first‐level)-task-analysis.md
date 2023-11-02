@@ -18,7 +18,8 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 <img width="580" alt="featInput" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/618d1b3d-63dc-46af-9016-54d7965d0ecc">
 
 *  Move to the `Stats` tab, first turn on `Add additional confound EVs` and then select the `outliers.txt` file in your `beh` folder as shown: <br/>
-<img width="577" alt="inputOutliers" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/fcebf2f5-2e62-4ec0-bd07-5143aeebc719">
+<img width="578" alt="inputOutliers" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/d4e1ccb6-998a-49ae-a690-db9652d3e7fc">
+
 
 *  Next, click on `Full model setup`. We will walk through set up of this as a class, including a closer look at the structure of the input text files. However, for reference, tabs for each explanatory variable (EV) should look like what is shown below: <br/>
 
