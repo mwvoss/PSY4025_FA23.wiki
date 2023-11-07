@@ -59,7 +59,7 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 <img width="1381" alt="clusterTable" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/4b0d867b-d917-4851-a358-f9ba51c8b2a2">
 
 </br>
-</br>
+<br/>
 * Just like with single-subject analyses, we can also use `fsleyes` to view the results more interactively:
     * Use the html report to locate the directory where the activation maps are on your computer
     * Use the terminal to move yourself there: e.g., `cd ~/fmriLab/flankerData_n4/group_n3.gfeat/cope3.feat/`
