@@ -27,17 +27,19 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 
 *  Keep `Use lower-level copes` as default, these are the five contrasts we set for the single-subject analyses
 *  Specify output directory to be in derivatives with the name `group_n3`: <br/>
-![feat-group-outputdir](images/group-analysis_feat-group-outputdir.png)
+<img width="582" alt="featGroupInput" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/9b0f73d1-e26b-45ca-88de-1409dc11c3e9">
 <br/>
 
 **Setup group model on `Stats` tab**: <br/>
 *  Select `Fixed effects`, which computes an average generalizable to only this set of participants. This is most appropriate if you have less than 10 subjects.
 *  Select `Model setup wizard` and keep the default of `single-group average` and click `Process`: <br/>
-![feat-model-setup-wizard-single-group](images/group-analysis_feat-model-setup-wizard-single-group.png) 
+![group-analysis_feat-model-setup-wizard-single-group](https://github.com/mwvoss/PSY4025_FA23/assets/24663988/73f3499e-e7a0-49d8-9230-672126567699)
+
 <br/>
 
 **Our group model**: Now what does the red line represent?<br/>
-![feat-group-model](images/group-analysis_feat-group-model.png)
+![group-analysis_feat-group-model](https://github.com/mwvoss/PSY4025_FA23/assets/24663988/74ff39e2-c4eb-4f3c-a372-221d0e05c311)
+
 <br/>
 
 **Post-stats tab**: all settings here can stay as default.
