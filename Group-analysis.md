@@ -48,34 +48,29 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 <br/>
 
 **Click `Go`**: 
-*  An html output report will come up in your browser. 
+*  An html output report will come up in your browser, or you can find it in the output folder you specified
 *  Once done, navigate to `Results` and click on `Lower-level contrast 3 (inc)`
 *  You should see the map below: <br/>
-![feat_n3-inc-group](images/group-analysis_feat_n3-inc-group.png)
+<img width="738" alt="incActivation" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/106c6699-9fa1-4beb-b3cc-270640bed30e">
+
 <br/>
 
 *  Click on the image in the html report, let's talk about the table you see below: <br/>
-![feat-group-cluster-output](images/group-analysis_feat-group-cluster-output.png)
+<img width="1381" alt="clusterTable" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/4b0d867b-d917-4851-a358-f9ba51c8b2a2">
+
 
 * Just like with single-subject analyses, we can also use `fsleyes` to view the results more interactively:
     * Use the html report to locate the directory where the activation maps are on your computer
-    * Use the terminal to move yourself there: `cd ~/fmriLab/data/bids/derivatives/group_n3.gfeat/cope3.feat/`
-    * Open `fsleyes` through the terminal with settings for viewing FEAT output: `fsleyes -ad /opt/fsl/data/standard/MNI152_T1_2mm_brain.nii.gz rendered_thresh_zstat1.nii.gz`
-    * You should see a display like below in `fsleyes`. Clicking on the buttons with arrows in the column labeled `Z Max location` will move your cursor to the location of that peak in brain activation. 
+    * Use the terminal to move yourself there: e.g., `cd ~/fmriLab/flankerData_n4/group_n3.gfeat/cope3.feat/`
+    * Open `fsleyes` through the terminal with settings for viewing FEAT output: `fsleyes -ad /opt/fsl/data/standard/MNI152_T1_2mm_brain.nii.gz thresh_zstat1.nii.gz`
+    * Change your color scale to orange->yellow
+    * Show your cluster table by selecting: View-> Layouts -> FEAT Mode
+    * Clicking on the buttons with arrows in the column labeled `Z Max location` will move your cursor to the location of that peak in brain activation. 
+    * See information from neuroanatomy atlases by selecting: Settings -> Ortho View 1 -> Atlas panel
+    * You should see a display like below in `fsleyes`. 
+![Screen Shot 2023-11-07 at 6 31 22 AM](https://github.com/mwvoss/PSY4025_FA23/assets/24663988/ef5c0331-7284-48da-971f-f40444daa13c)
+
 </br>
 <br/>
-
-![feat-group-cluster-output](images/group-analysis_feat-group-cluster-output-fsleyes.png)
-
-
 <br/>
-
-At the end of a task-activation group analysis our statistical maps are in a standard template space, which is a coordinate system and anatomical space that is common for all subjects so that we can compare activations across the subjects, to results from other studies using the same common reference space, and to anatomical atlases built in that same reference space.
-    * FSL comes with a [collection of atlases](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/Atlases) in the MNI152 standard template space that we can view in `fsleyes` to look up anatomy of activation peaks.
-    * In the `fsleyes` menu, select `Settings -> Ortho View 1 -> Atlas panel` as shown below. You will now see a new panel in your `fsleyes` layout that links you to the atlases bundled with FSL. 
-</br>
-<br/>
-![feat-group-cluster-output2](images/group-analysis_feat-atlas-menu.png)
-</br>
-![feat-group-cluster-output3](images/group-analysis_feat-atlas-view.png)
 
