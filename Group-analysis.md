@@ -23,12 +23,14 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 *  Keep default of `Inputs are lower-level FEAT directories`
 *  Keep `Number of inputs` to 3, because we have 3 subjects 
 *  Click to `Select FEAT directories` and select each of your `flanker.feat` folders: <br/>
+<img width="582" alt="featGroupInput" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/9b0f73d1-e26b-45ca-88de-1409dc11c3e9">
 
 
 *  Keep `Use lower-level copes` as default, these are the five contrasts we set for the single-subject analyses
 *  Specify output directory to be in derivatives with the name `group_n3`: <br/>
-<img width="582" alt="featGroupInput" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/9b0f73d1-e26b-45ca-88de-1409dc11c3e9">
+<img width="438" alt="featGroupOutput" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/f24b4bed-9b64-43bc-8da9-4097405df1e3">
 <br/>
+
 
 **Setup group model on `Stats` tab**: <br/>
 *  Select `Fixed effects`, which computes an average generalizable to only this set of participants. This is most appropriate if you have less than 10 subjects.
