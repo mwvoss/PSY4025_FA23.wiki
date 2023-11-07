@@ -72,7 +72,7 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
     * You should see a display like below in `fsleyes`. 
 ![Screen Shot 2023-11-07 at 6 31 22 AM](https://github.com/mwvoss/PSY4025_FA23/assets/24663988/ef5c0331-7284-48da-971f-f40444daa13c)
 
-</br>
 <br/>
 <br/>
+
 
