@@ -74,5 +74,7 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 
 <br/>
 <br/>
+* For your next fMRI task analysis technical assignment, you will need to complete the single-subject task analysis for sub-004 and create a new group analysis that includes all subjects in your dataset (sub-001, sub-002, sub-003, sub-004)
+
 
 
