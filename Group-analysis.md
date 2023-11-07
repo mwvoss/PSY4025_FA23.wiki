@@ -11,7 +11,7 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 <br/>
 <br/>
 
-**Group analysis GUI**: Our group analysis will determine the average activation across subjects for each of our contrasts that we made within-subjects (e.g., con>baseline, neu>baseline, inc>baseline, inc>nue, con>neu).
+**Group analysis GUI**: Our group analysis will determine the average activation across subjects for each of our contrasts that we made within-subjects (e.g., con>baseline, neu>baseline, inc>baseline, errors, inc>nue, con>neu).
 *  In terminal, move yourself to your data folder by typing `cd ~/fmriLab/`
 *  Type `fsl` and click on `FEAT FMRI analysis`
 *  In the top-left menu, select `Higher-level analysis`: <br/>
