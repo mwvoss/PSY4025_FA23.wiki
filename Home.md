@@ -15,4 +15,4 @@ Welcome to the PSY4025_FA23 wiki!
 * Skull-strip your T1 ([link](https://github.com/mwvoss/PSY4025_FA23/wiki/Skull-strip-the-T1-image))
 * Preprocess your functional image ([link](https://github.com/mwvoss/PSY4025_FA23/wiki/Preprocess-your-functional-image))
 * Single subject (first-level) task analysis ([link](https://github.com/mwvoss/PSY4025_FA23/wiki/Single-subject-(first%E2%80%90level)-task-analysis))
-* Group analysis
+* Group analysis ([link](https://github.com/mwvoss/PSY4025_FA23/wiki/Group-analysis))
