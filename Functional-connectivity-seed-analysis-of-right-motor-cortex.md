@@ -8,7 +8,7 @@ You should also have the "skull-striped T1 image" saved under `~/fmriLab/flanker
 
 
 ## What you will learn from this lab practice
-- How to replicate this famous finding from Biswal 1995 \
+- How to replicate this famous finding from Biswal 1995 
 <img width="293" alt="practical-rsfc_biswal-map" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/752f1cd0-aa49-443e-9987-2b2d5622833f">
 
 - Understand how to preprocess fMRI data for resting-state functional connectivity analysis
@@ -19,8 +19,8 @@ You should also have the "skull-striped T1 image" saved under `~/fmriLab/flanker
 We will use the steps you learned from last block to preprocess the resting-state data.
 
 - Let's use FEAT again to set up preprocessing
-    - Go to the subject folder and launch FSL\
-        `cd ~/fmriLab/flankerData_n4/sub-001/func`\
+    - Go to the subject folder and launch FSL
+        `cd ~/fmriLab/flankerData_n4/sub-001/func`
         `fsl`
     - In FSL GUI, open 'FEAT FMRI analysis'
         - Define scope of 'First-level analysis' to 'Preprocessing' at the top of the GUI
