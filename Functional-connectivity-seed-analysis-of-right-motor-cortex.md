@@ -20,8 +20,8 @@ We will use the steps you learned from last block to preprocess the resting-stat
 
 - Let's use FEAT again to set up preprocessing
     - Go to the subject folder and launch FSL
-        `cd ~/fmriLab/flankerData_n4/sub-001/func` </br>
-        `fsl`
+        * `cd ~/fmriLab/flankerData_n4/sub-001/func`
+        * `fsl`
     - In FSL GUI, open 'FEAT FMRI analysis'
         - Define scope of 'First-level analysis' to 'Preprocessing' at the top of the GUI
         - Select `sub-001-task-rest_bold.nii.gz` as input 4D. 
