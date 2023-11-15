@@ -1,10 +1,10 @@
 # Hands on Practical for Resting-state Functional Connectivity
 
-For this hands on lab practice, we will be using data from sub-001 that you downloaded and processed for the previous block. \
+For this hands on lab practice, we will be using data from sub-001 that you downloaded and processed for the previous block. 
 
-They should be located at `~/fmriLab/flankerData_n4/`, and you should be able to navigate to it by doing `cd ~/fmriLab/flankerData_n4`.   \
+They should be located at `~/fmriLab/flankerData_n4/`, and you should be able to navigate to it by doing `cd ~/fmriLab/flankerData_n4`.   
 
-You should also have the "skull-striped T1 image" saved under `~/fmriLab/flankerData_n4/sub-001/anat/` \
+You should also have the "skull-striped T1 image" saved under `~/fmriLab/flankerData_n4/sub-001/anat/` 
 
 
 ## What you will learn from this lab practice
