@@ -56,7 +56,7 @@ We will use the steps you learned from last block to preprocess the resting-stat
     - Use fsleys to look at how the low-pass filter changes the timeseries
 
 
-## Step 2. Extract the seed time-series
+## Step 2. Locate seed in fsleyes and extract the seed time-series
 - Stay in the preprocessed output folder `~/fmriLab/flankerData_n4/sub-001/func/rest_rmot.feat/`
 - Use fsleyes to open up the preprocessed structural image
   - `file`, `add from file`, goto `reg`, select `highres`
