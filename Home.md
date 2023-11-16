@@ -21,4 +21,4 @@ Welcome to the PSY4025_FA23 wiki!
 <br>
 
 # Resting state analysis
-* Functional connectivity seed analysis of right motor cortex ([link](LINK))
+* Functional connectivity seed analysis of right motor cortex ([link](https://github.com/mwvoss/PSY4025_FA23/wiki/Functional-connectivity-seed-analysis-of-right-motor-cortex))
