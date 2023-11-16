@@ -78,5 +78,7 @@ x=34 (top row), y=-12 (middle row), z=24 (lower row)
   - Based on the distribution, what would be a reasonable threshold to try to replicate the seed map at the start of the tutorial?
   - Save your seedmap in an image by clicking on the disk to the left of the image name in your Overlay list
 
+<img width="1461" alt="Screen Shot 2023-11-16 at 10 14 25 AM" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/adff8702-7621-45bd-a832-ea2b6bae9e5d">
+
 
 Pick another region in the brain to make a seed map that you predict would NOT overlap with your motor cortex seed map. Share your results with your neighbor!
