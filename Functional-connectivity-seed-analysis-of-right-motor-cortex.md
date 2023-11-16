@@ -80,7 +80,7 @@ x=34 (top row), y=-12 (middle row), z=24 (lower row)
 
 <img width="1461" alt="Screen Shot 2023-11-16 at 10 14 25 AM" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/adff8702-7621-45bd-a832-ea2b6bae9e5d">
 
-</br>
-</br>
+
+<br/>
 
 Pick another region in the brain to make a seed map that you predict would NOT overlap with your motor cortex seed map. Share your results with your neighbor!
