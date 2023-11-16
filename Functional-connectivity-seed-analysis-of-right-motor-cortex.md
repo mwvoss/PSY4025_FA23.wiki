@@ -55,17 +55,8 @@ We will use the steps you learned from last block to preprocess the resting-stat
     - If interested in an explanation for this, see here: https://www.jiscmail.ac.uk/cgi-bin/webadmin?A2=fsl;fc5b33c5.1205 
 
 ## Step 2. Locate seed in fsleyes and extract the seed time-series
+
 - Stay in the preprocessed output folder `~/fmriLab/flankerData_n4/sub-001/func/rest_rmot.feat/`
-- Use fsleyes to open up the preprocessed structural image
-  - `file`, `add from file`, goto `reg`, select `highres`
-- Add the `filtered_func_data`, use it as underlay (place as a layer underneath the highres). Use the skills you learned from the previous section to play around with opacity and color. Make sure they are nicely aligned.
-- Let us navigate to the right motor cortex. At the location tab in the bottom, enter the following x y z coordinate for scanner anatomical space: \
-x=34 (top row), y=-12 (middle row), z=24 (lower row)
-- In the Overlay list panel, select filtered_func_data image, write down the "voxel location" coordinates which should be  21 32 26
-<img width="237" alt="practical-rsfc_rmot-cross" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/128d16bf-8d8a-4540-914c-228eb6bbbd35">
-
-<img width="222" alt="practical-rsfc_rmot-coords" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/92cb5b4e-1dd4-4bc7-a73d-45e038c63049">
-
 
 - We will now create an ROI mask around that coordinate. In the terminal (still in `rest_rmot.feat`), do
   - `fslmaths filtered_func_data.nii.gz -mul 0 -add 1 -roi 21 1 32 1 26 1 0 1 right_motor -odt float`
@@ -74,6 +65,17 @@ x=34 (top row), y=-12 (middle row), z=24 (lower row)
 
 - Extract time-series from right_motor from the low-pass filetered data, do: \
 `fslmeants -i filtered_func_data.nii.gz -o right_motor.txt -m right_motor.nii.gz`
+
+- Use fsleyes to open up the preprocessed structural image
+  - `file`, `add from file`, goto `reg`, select `highres`
+- Add the `filtered_func_data`, use it as underlay (place as a layer underneath the highres). Use the skills you learned from the previous section to play around with opacity and color. Make sure they are nicely aligned.
+- Let us navigate to the right motor cortex. At the location tab in the bottom, enter the following x y z coordinate for scanner anatomical space: \
+x=34 (top row), y=-12 (middle row), z=24 (lower row)
+- In the Overlay list panel, select filtered_func_data image and your seed mask
+<img width="237" alt="practical-rsfc_rmot-cross" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/128d16bf-8d8a-4540-914c-228eb6bbbd35">
+
+<img width="222" alt="practical-rsfc_rmot-coords" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/92cb5b4e-1dd4-4bc7-a73d-45e038c63049">
+
 
 
 ## Step 3. Run the functional connectivity analysis using FEAT. Inputing the seed time-series as the regressor
