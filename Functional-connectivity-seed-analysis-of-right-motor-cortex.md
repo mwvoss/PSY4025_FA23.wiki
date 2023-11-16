@@ -53,8 +53,6 @@ We will use the steps you learned from last block to preprocess the resting-stat
     - `highpass_sigma = 1 / (2.35 * TR * HP_freq)` (we use "-1" because we already highpassed the data)
     - `lowpass_sigma = 1 / (2.35 * TR * LP_freq))` (remember TR is 2s)
     - If interested in an explanation for this, see here: https://www.jiscmail.ac.uk/cgi-bin/webadmin?A2=fsl;fc5b33c5.1205 
-    - Use fsleys to look at how the low-pass filter changes the timeseries
-
 
 ## Step 2. Locate seed in fsleyes and extract the seed time-series
 - Stay in the preprocessed output folder `~/fmriLab/flankerData_n4/sub-001/func/rest_rmot.feat/`
