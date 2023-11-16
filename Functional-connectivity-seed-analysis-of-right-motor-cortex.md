@@ -55,58 +55,28 @@ We will use the steps you learned from last block to preprocess the resting-stat
     - If interested in an explanation for this, see here: https://www.jiscmail.ac.uk/cgi-bin/webadmin?A2=fsl;fc5b33c5.1205 
 
 
-## Step 2. Locate seed in fsleyes and extract the seed time-series
+## Step 2. Locate a seed region of interest in fsleyes 
 
 - Stay in the preprocessed output folder `~/fmriLab/flankerData_n4/sub-001/func/rest_rmot.feat/`
 
-- We will now create an ROI mask around that coordinate. In the terminal (still in `rest_rmot.feat`), do
-  - `fslmaths filtered_func_data.nii.gz -mul 0 -add 1 -roi 21 1 32 1 26 1 0 1 right_motor -odt float`
-  - `fslmaths right_motor.nii.gz -kernel sphere 5 -fmean right_motor -odt float`
-
-- Check the anatomical location of right_motor.nii.gz file that you just created.
+- Locate the right motor cortex
   - Use fsleyes to open up the preprocessed structural image
      - `file`, `add from file`, goto `reg`, select `highres`
-  - Also add the `filtered_func_data` and your new seed mask
+  - Also add the `filtered_func_data` 
   - In the Overlay list panel, select filtered_func_data image 
-  - Navigate to the right motor cortex. At the location tab in the bottom, enter the following x y z coordinate for scanner anatomical space: \
+  - To navigate to the right motor cortex, enter the following x y z coordinate for scanner anatomical space: \
 x=34 (top row), y=-12 (middle row), z=24 (lower row)
 
 <img width="1468" alt="Screen Shot 2023-11-16 at 9 45 47 AM" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/b6db0faf-87f5-4029-b6d2-2fd30e92719d">
 
+
+## Step 3. Create a functional connectivity seed map using fsleyes. 
+
   - With your cursor on your seed mask, go to `View` -> `Timeseries`
   - With your cursor still on your seed mask, go to `Tools` -> `Seed correlation (Pearson)` - what do you see?!
-
-- Extract time-series from right_motor from the low-pass filetered data, do: \
-`fslmeants -i filtered_func_data.nii.gz -o right_motor.txt -m right_motor.nii.gz`
-
-
-## Step 3. Run the functional connectivity analysis using FEAT. Inputing the seed time-series as the regressor
-
-- In the terminal, move to where your `rest_rmot.feat` output is, do: `cd ~/fmriLab/flankerData_n4/sub-001/func/`
-- Start `fsl`, open `FEAT`
-- Change `Full analysis` to `Statistics`
-- Click Input is a FEAT directory, and select the `rest_rmot.feat` folder as input.
-- Click Stats tab. Keep `Don't add Motion Parameters` 
+  - Notice we now have a new image in our Overlay list, and we can explore it's range and distribution to understand it more
+  - Based on the distribution, what would be a reasonable threshold to try to replicate the seed map at the start of the tutorial?
+  - Save your seedmap in an image by clicking on the disk to the left of the image name in your Overlay list
 
 
-- Click Full model setup
-  - In EV name, enter "right motor"
-  - Change `Basic shape` to `Custom (1 entry per volume)`
-  - In Filename, click the folder icon and select `right_motor.txt`
-  - Change `Convolution` to `None`, and unclick Add temporal derivative and Apply temporal filtering
-  - View the design, what is this? 
-<img width="768" alt="practical-rsfc_tab-stats" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/d89513db-1854-4df8-b108-5f9d2c7cc0a7">
-
-- Move to the Post-stats tab
-  - Change the Z threshold to 8
-<img width="420" alt="practical-rsfc_tab-prestats-thresh" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/6fc3383b-8979-4314-a614-36231dca33dc">
-
-- Hit Go!
-- Inspect progress in the FEAT report html page.
-- In the terminal, launch `fsleyes again`, we will load both the `reg/highres` and the `rendered_thresh_zstat1.nii.gz` images.
-- After loading the `rendered_thresh_zstat1`, we can change both the colorbar and the min threshold to examine regions that show strong functional connectivity with our right motor seed.
-<img width="1127" alt="practical-rsfc_fsleyes-rmot-map" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/652713d8-8ff3-4aba-ad24-39435fed0c94">
-
-- We can also see our full map in our `report_poststats.html`
-
-<img width="567" alt="practical-rsfc_report-poststats" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/cf591214-663a-4721-82d6-3fe3808e52d0">
+Pick another region in the brain to make a seed map that you predict would NOT overlap with your motor cortex seed map. Share your results with your neighbor!
