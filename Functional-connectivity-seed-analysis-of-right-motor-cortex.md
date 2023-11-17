@@ -88,6 +88,7 @@ x=34 (top row), y=-12 (middle row), z=24 (lower row)
 
 ## Technical Assignment. Run the same seed analysis for the "task state" by using the flanker data  
    - Replicate all the steps above with sub-001 but use their flanker data as input (`sub-001_task-flanker_bold.nii.gz`)
+   - I suggest you name your .feat folder something distinct, like `flanker_rmot.feat`
    - Create a seed map for the right motor cortex, that you threshold at r>.70 like above, and display your timeseries in fsleyes
    - Overlay your seedmap from resting state, threshold at r>.70, and display the map in a different color
    - Are they more similar or different than you expected and why?
