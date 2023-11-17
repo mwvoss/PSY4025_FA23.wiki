@@ -76,7 +76,7 @@ x=34 (top row), y=-12 (middle row), z=24 (lower row)
   - With your cursor still on your seed mask, go to `Tools` -> `Seed correlation (Pearson)` - what do you see?!
   - Notice we now have a new image in our Overlay list, and we can explore it's range and distribution to understand it more
   - Based on the distribution, what would be a reasonable threshold to try to replicate the seed map at the start of the tutorial?
-  - **Save your seedmap** in an image by clicking on the disk to the left of the image name in your Overlay list. Your saved image will end in `.nii.gz` which is a "nifti file" that you can open in fsl later.
+  - **Save your seedmap** in an image by clicking on the disk to the left of the image name in your Overlay list. Your saved image will end in `.nii.gz` which is a "nifti file" that you can open again in fsl later.
 
 <img width="1461" alt="Screen Shot 2023-11-16 at 10 14 25 AM" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/adff8702-7621-45bd-a832-ea2b6bae9e5d">
 
