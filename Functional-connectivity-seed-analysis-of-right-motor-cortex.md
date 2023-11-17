@@ -96,7 +96,7 @@ x=34 (top row), y=-12 (middle row), z=24 (lower row)
    - With your task timeseries and thresholded seedmaps from rest and task in view, save your work by taking a screenshot with these steps:
        - Applications -> Accessories -> Scroll down to `Screenshot`
        - Select a region -> use your cursor to select your fsleyes display
-       - Save your map as: `hawkid_rmot_seedmap.png` 
+       - Save your map as: `hawkid_rmot_seedmaps.png` 
 
 <br/>
 <br/>
