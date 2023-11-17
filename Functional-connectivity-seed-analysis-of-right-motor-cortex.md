@@ -86,8 +86,8 @@ x=34 (top row), y=-12 (middle row), z=24 (lower row)
 <img width="1082" alt="Screen Shot 2023-11-17 at 10 43 29 AM" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/2409f38b-9bc7-469f-8ad2-f0c743135937">
 
 
-## Technical Assignment. Run the same seed analysis for the "task state" by using the flanker data (`sub-001_task-flanker_bold.nii.gz`). 
-   - Replicate all the steps above with sub-001 but use their flanker data as input instead of rest data
+## Technical Assignment. Run the same seed analysis for the "task state" by using the flanker data  
+   - Replicate all the steps above with sub-001 but use their flanker data as input (`sub-001_task-flanker_bold.nii.gz`)
    - Create a seed map for the right motor cortex, that you threshold at r>.70 like above, and display your timeseries in fsleyes
    - Overlay your seedmap from resting state, threshold at r>.70, and display the map in a different color
    - Are they more similar or different than you expected and why?
