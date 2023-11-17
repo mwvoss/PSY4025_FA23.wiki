@@ -80,6 +80,17 @@ x=34 (top row), y=-12 (middle row), z=24 (lower row)
 
 <img width="1461" alt="Screen Shot 2023-11-16 at 10 14 25 AM" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/adff8702-7621-45bd-a832-ea2b6bae9e5d">
 
+## Step 4. Threshold your functional connectivity seed map and save your result with a screenshot
+   - Below is an example of steps in fsleyes for thresholding your seedmap to keep only the voxels with the strongest correlation to your seed.
+
+![Threshold](https://github.com/mwvoss/PSY4025_FA23/assets/24663988/01b1f742-f510-4038-aa5d-f1c4270d3308)
+   
+   - With your timeseries and thresholded seedmap in view, save your work by taking a screenshot with these steps:
+       - Applications -> Accessories -> Scroll down to `Screenshot`
+       - Select a region -> use your cursor to select your fsleyes display
+       - Save your map from the rest data as: `hawkid_rmot_rest.png` 
+       - Save your map from the flanker data as: `hawkid_rmot_flanker.png`
+
 
 <br/>
 <br/>
