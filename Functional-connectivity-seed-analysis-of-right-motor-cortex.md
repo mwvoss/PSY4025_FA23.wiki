@@ -70,7 +70,7 @@ x=34 (top row), y=-12 (middle row), z=24 (lower row)
 <img width="1468" alt="Screen Shot 2023-11-16 at 9 45 47 AM" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/b6db0faf-87f5-4029-b6d2-2fd30e92719d">
 
 
-## Step 3. Create a functional connectivity seed map using fsleyes. 
+## Step 3. Create a functional connectivity seed map using fsleyes and save it as a nifti file. 
 
   - With your cursor on your seed mask, go to `View` -> `Timeseries`
   - With your cursor still on your seed mask, go to `Tools` -> `Seed correlation (Pearson)` - what do you see?!
@@ -80,17 +80,22 @@ x=34 (top row), y=-12 (middle row), z=24 (lower row)
 
 <img width="1461" alt="Screen Shot 2023-11-16 at 10 14 25 AM" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/adff8702-7621-45bd-a832-ea2b6bae9e5d">
 
-## Step 4. Threshold your functional connectivity seed map and save your result with a screenshot
+## Step 4. Threshold your functional connectivity seed map 
    - Below is an example of steps in fsleyes for thresholding your seedmap to keep only the voxels with the strongest correlation to your seed.
 
 <img width="1082" alt="Screen Shot 2023-11-17 at 10 43 29 AM" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/2409f38b-9bc7-469f-8ad2-f0c743135937">
+
+
+## Technical Assignment. Run the same seed analysis for the "task state" by using the flanker data (`sub-001_task-flanker_bold.nii.gz`). 
+   - Replicate all the steps above with sub-001 but use their flanker data as input instead of rest data
+   - Create a seed map for the right motor cortex, that you threshold at r>.70 like above, and display your timeseries in fsleyes
+   - Overlay your seedmap from resting state, threshold at r>.70, and display the map in a different color
+   - Are they more similar or different than you expected and why?
   
-   - With your timeseries and thresholded seedmap in view, save your work by taking a screenshot with these steps:
+   - With your task timeseries and thresholded seedmaps from rest and task in view, save your work by taking a screenshot with these steps:
        - Applications -> Accessories -> Scroll down to `Screenshot`
        - Select a region -> use your cursor to select your fsleyes display
-       - Save your map from the rest data as: `hawkid_rmot_rest.png` 
-       - Save your map from the flanker data as: `hawkid_rmot_flanker.png`
-
+       - Save your map as: `hawkid_rmot_seedmap.png` 
 
 <br/>
 <br/>
