@@ -9,7 +9,8 @@ You should also have the "skull-striped T1 image" saved under `~/fmriLab/flanker
 
 ## What you will learn from this lab practice
 - How to replicate this famous finding from Biswal 1995 
-<img width="293" alt="practical-rsfc_biswal-map" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/752f1cd0-aa49-443e-9987-2b2d5622833f">
+<img width="293" alt="practical-rsfc_biswal-map" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/edb6edaf-b0dd-4c3a-a3c5-367613ffaa8b">
+
 
 - Understand how to preprocess fMRI data for resting-state functional connectivity analysis
 - Understand how to extract and input a "seed" timeseries to search for brain regions that show resting-state connectivity with this "seed" region of interest.
