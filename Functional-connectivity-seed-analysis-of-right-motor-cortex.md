@@ -98,6 +98,7 @@ x=34 (top row), y=-12 (middle row), z=24 (lower row)
        - Applications -> Accessories -> Scroll down to `Screenshot`
        - Select a region -> use your cursor to select your fsleyes display
        - Save your map as: `hawkid_rmot_seedmaps.png` 
+       - Upload this `.png` file to ICON to turn in your technical assignment
 
 <br/>
 <br/>
